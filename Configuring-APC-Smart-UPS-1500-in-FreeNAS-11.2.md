@@ -1,15 +1,11 @@
 # Steps Taken
 
-
+Plug in USB, and look for device name in logs.
 ```
-Apr  3 19:24:33 freenas ugen0.5: <American Power Conversion Smart-UPS 1500 RM FW617.3.D USB FW8.1> at usbus0
-```
-
-```
-Apr  3 19:24:37 freenas upsmon[6154]: UPS [ups]: connect failed: Connection failure: Connection refused
+ugen0.5: <American Power Conversion Smart-UPS 1500 RM FW617.3.D USB FW8.1> at usbus0
 ```
 
-Initial attempt. Wasn't sure what to call the device.
+Initial attempt. Wasn't sure what to call the device. These connection refused errors repeatedly show up in the logs. I believe the error rate matches the default polling frequency of 2 seconds.
 ```
 APC ups 1 Smart-UPS (apcsmart)
 ugen0.5
