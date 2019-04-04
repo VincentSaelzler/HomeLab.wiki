@@ -19,16 +19,18 @@ upsmon[7435]: UPS [old-smart-1500]: connect failed: Connection failure: Connecti
 
 Got a more specific suggestion on what to call the device, but still get same error.
 ```
-APC ups 1 Smart-UPS (apcsmart)
-/dev/ugen0.5
+Identifier: old-smart-1500
+Driver / Remote Host: APC ups 1 Smart-UPS (apcsmart)
+Port or Hostname: /dev/ugen0.5
 =>
 upsmon[7435]: UPS [old-smart-1500]: connect failed: Connection failure: Connection refused
 ```
 
-Trying a USB version of the driver. The connection refused errors seem to have stopped; I'll take that as progress.
+Trying a USB version of the driver. The connection refused errors seem to have stopped; I'll take that as progress. Got a different error when trying to start the service.
 ```
-APC ups 2 Smart-UPS USB USB (usbhid-ups)
-/dev/ugen0.5
+Identifier: old-smart-1500
+Driver / Remote Host: APC ups 2 Smart-UPS USB USB (usbhid-ups)
+Port or Hostname: /dev/ugen0.5
 =>
 smartd[11056]: Configuration file /usr/local/etc/smartd.conf parsed but has no entries
 ```
