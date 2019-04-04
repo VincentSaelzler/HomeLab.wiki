@@ -25,12 +25,12 @@ APC ups 1 Smart-UPS (apcsmart)
 Apr  3 19:29:31 freenas upsmon[7435]: UPS [old-smart-1500]: connect failed: Connection failure: Connection refused
 ```
 
-Tryning a USB version of the `apcsmart` driver.
+Trying a USB version of the driver. The connection refused errors seem to have stopped; I'll take that as progress.
 ```
-APC ups 1 Smart-UPS (apcsmart)
+APC ups 2 Smart-UPS USB USB (usbhid-ups)
 /dev/ugen0.5
 =>
-
+smartd[11056]: Configuration file /usr/local/etc/smartd.conf parsed but has no entries
 ```
 
 
