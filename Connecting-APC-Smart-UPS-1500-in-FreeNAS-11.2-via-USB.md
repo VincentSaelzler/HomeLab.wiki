@@ -1,4 +1,4 @@
-References
+# References
 [FreeNAS User Guide](https://www.ixsystems.com/documentation/freenas/11.2/services.html#ups)
 
 # Steps Taken
@@ -34,7 +34,11 @@ Port or Hostname: /dev/ugen0.5
 =>
 smartd[11056]: Configuration file /usr/local/etc/smartd.conf parsed but has no entries
 ```
-Rebooted, then **Whoops**! I realized the last error message was caused because I was trying to start the smart service, not the UPS service. It works!
+Rebooted, then **Whoops**! I realized the last error message was caused because I was trying to start the smart service, not the UPS service.
+
+It works!
+
+![Config](https://github.com/VincentSaelzler/HomeLab/blob/UPS-FreeNAS/Images/FreeNAS%20UPS%20Config%20USB.png)
 ```
 # upsc old-smart-1500
 battery.charge: 100
