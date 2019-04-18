@@ -4,7 +4,7 @@ There are three machines involved. They are all running network ups tools (NUT).
 2. Proxmox Slave. Configured using standard configuration files.
 3. FreeNAS Slave. Configured using FreeNAS web GUI.
 
-Ideally, FreeNAS would have been the master. However, the configuration options in the Web GUI were lacking. The alternative was to over-write what the web GUI auto generates. That, however, seemed kludgey to me.
+Ideally, FreeNAS would have been the master. I was able to get the [UPS connected to FreeNAS via USB](https://github.com/VincentSaelzler/HomeLab/wiki/Connecting-APC-Smart-UPS-1500-in-FreeNAS-11.2-via-USB). However, the configuration options in the Web GUI were lacking. The alternative was to over-write what the web GUI auto generates. That, however, seemed kludgey to me.
 
 The Proxmox node actually running the VMs can't be the master either, because it needs to shut down first.
 
