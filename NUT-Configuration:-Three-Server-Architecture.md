@@ -21,3 +21,19 @@ Ticket: #43932
 5. freenas shuts down
 6. pve0 shuts down
 7. ~~`old-smart-1500` UPS shuts down~~
+
+
+
+#### Notable Differences from Master
+
+Overall, there are less configuration files. In terms of the contents:
+
+- nut.conf:
+  - `netclient` vs `netserver`
+- upsmon.conf
+  - `MONITOR` directive
+  - no `POWERDOWNFLAG`
+- upssched.conf
+  - the number of seconds for turn-off timer
+- /bin/upssched-cmd
+  - exactly the same
