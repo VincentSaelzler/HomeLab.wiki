@@ -16,3 +16,7 @@ Firewall / NAT
 
 Firewall Rule should be auto-created.
 [Image]
+
+## Troubleshooting
+
+At first, I couldn't connect from the public internet. **Rebooting the pfSense router fixed the issue!**
