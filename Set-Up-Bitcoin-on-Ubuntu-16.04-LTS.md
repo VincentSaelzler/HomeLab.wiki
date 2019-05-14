@@ -52,5 +52,7 @@ vince@bitcoin0:~$ bitcoin-cli getblockcount
 228832
 ```
 
+## Configure Router to Forward Ports via NAT
+Follow Directions on [Configuring NAT on pfSense](https://github.com/VincentSaelzler/HomeLab/wiki/Configuring-NAT-on-pfSense) with port `8333`.
 
-
+To test, use the [bitnodes](https://bitnodes.earn.com/#join-the-network) page to confirm that the outside world can access your node.
