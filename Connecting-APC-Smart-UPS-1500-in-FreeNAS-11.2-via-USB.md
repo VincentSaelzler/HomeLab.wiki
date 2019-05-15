@@ -38,7 +38,6 @@ Rebooted, then **Whoops**! I realized the last error message was caused because 
 
 It works!
 
-![Config](https://github.com/VincentSaelzler/HomeLab/blob/UPS-FreeNAS/Images/FreeNAS%20UPS%20Config%20USB.png)
 ```
 # upsc old-smart-1500
 battery.charge: 100
