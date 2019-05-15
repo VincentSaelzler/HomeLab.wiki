@@ -1,7 +1,6 @@
-# Archive Notice
-Why does the title of this page start with "Archive"? Because it doesn't reflect the current status of the master branch.
+**Archive Notice**
 
-It's still great documentation, so I kept it around.
+This page doesn't reflect the current status of the master branch. It's still great documentation, so I kept it around!
 
 # References
 [FreeNAS User Guide](https://www.ixsystems.com/documentation/freenas/11.2/services.html#ups)
