@@ -1,5 +1,10 @@
-### Booting FreeNAS USB Stick on R720xd
+# Booting FreeNAS USB Stick on R720xd
+## Conjecture
+I *believe* that if no other HDDs/USB Sticks/SSDs are detected, it will eventually boot from the FreeNAS USB.
 
+To be clear, I mean **no** other HDDs/USB Sticks/SSDs. That includes non-bootable ones.
+
+## Full Set of Steps That Definitely Worked
 Firmware 2.7.0
 
 Remove all HDDs and USB Sticks
@@ -17,4 +22,3 @@ Plug in BOOTABLE FreeNAS usb to FRONT panel
 Don't push anything. It will try and boot via network, then boot from the FreeNAS USB
 
 Once in installer interface, THEN open lid and insert USB drive that is target of installation.
-
