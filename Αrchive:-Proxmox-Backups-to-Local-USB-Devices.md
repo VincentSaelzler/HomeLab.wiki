@@ -1,3 +1,6 @@
+**Archive Notice**
+
+This page is just a general guide, and doesn't directly relate to the source files of the project.
 # Backups to Local USB Devices
 
 Basically, to big external USB HDDs.
