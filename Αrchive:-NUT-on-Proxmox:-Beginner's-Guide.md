@@ -1,4 +1,6 @@
-This is a generic configuration. It's not exactly how the home lab is actually configured. However, it helps address some of the basic questions and "gochas" that pop up.
+**Archive Notice**
+
+This page is just a general guide, and doesn't directly relate to the source files of the project.
 
 ### NUT Configuration in ProxMox
 
