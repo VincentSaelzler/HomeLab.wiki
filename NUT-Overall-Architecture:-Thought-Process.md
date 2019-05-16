@@ -4,8 +4,9 @@ There are two machines involved. The R720xd (FreeNAS), and the R620 (Proxmox).
 - Both of them are in slave mode.
 - The UPS remains "on" even after both servers shut off, and will the batteries will eventually grind down to 0%, despite not powering anything important.
 
+Overall, I'm not super happy with the setup
 # `HOTSYNC`: The Big Stumbling Block
-Overall, I'm not super happy with the setup. I would prefer that FreeNAS was the master, and that the UPS actually shut off entirely during a power outage (to prevent it needlessly adding wear-and-tear on the batteries).
+I would prefer that FreeNAS was the master, and that the UPS actually shut off entirely during a power outage (to prevent it needlessly adding wear-and-tear on the batteries).
 
 The critically important aspect of the setup is to have
 1. The R620 (Proxmox) shut down first, because it's running the VMs that rely on FreeNAS iSCSI storage
