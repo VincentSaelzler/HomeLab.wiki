@@ -1,6 +1,6 @@
 **Archive Notice**
 
-This page doesn't reflect the current status of the master branch. It's still great documentation, so I kept it around!
+This page is just a general guide, and doesn't directly relate to the source files of the project.
 # Why
 The template configuration files that come installed with packages often include lots of comments and non-necessary lines.
 
