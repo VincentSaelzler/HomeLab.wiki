@@ -1,3 +1,6 @@
+**Archive Notice**
+
+This page is just a general guide, and doesn't directly relate to the source files of the project.
 # Users
 ## Name and Number of Users
 I'm sure it would be possible to create an admin user with `sudo` privileges in Arch, but I don't see a reason for the added complexity. Ubuntu, on the other hand, disables `root` by default, so leaving that setup as-is. `sudo` is automatically configured during installation. 
