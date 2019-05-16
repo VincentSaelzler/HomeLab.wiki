@@ -8,6 +8,6 @@ There are also some files that don't relate to the source files directly. That c
 1. They are outdated or
 1. They are just general guides / topics
 
-The titles of these pages are prefixed with `Αrchive: `. Note that the `Α` is actually a Greek capital Alpha. That's to have the pages appear at the bottom of the page list.
+The titles of these pages are prefixed with `Αrchive: `. The `Α` is actually a Greek capital Alpha. That's to have the pages appear at the bottom of the page list.
 
 There is a bit of technical inter-dependence between the wiki and the source code. That's because the images are stored in the repository.
