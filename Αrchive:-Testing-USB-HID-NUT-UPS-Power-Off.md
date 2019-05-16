@@ -1,3 +1,7 @@
+**Archive Notice**
+
+This page is just a general guide, and doesn't directly relate to the source files of the project.
+
 # Background
 In an ideal world, a power outage would cause all servers to shut down, followed by having the UPS itself turn off.
 
