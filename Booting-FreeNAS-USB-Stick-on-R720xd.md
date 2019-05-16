@@ -1,4 +1,3 @@
-# Booting FreeNAS USB Stick on R720xd
 ## Conjecture
 I *believe* that if no other HDDs/USB Sticks/SSDs are detected, it will eventually boot from the FreeNAS USB.
 
