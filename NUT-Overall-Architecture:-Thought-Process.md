@@ -18,8 +18,9 @@ The critically important aspect of the setup is to have
 # The `USBHID-UPS` Driver: Another Speed Bump
 I might have considered "hacking" FreeNAS and manually forcing the contents of the NUT config files, if there wasn't an additional problem.
 
-As the [NUT USB HID Driver Manual](https://networkupstools.org/docs/man/usbhid-ups.html) indicates, not all UPSs respond to shutdown commands the same way.
+As the [NUT USB HID Driver Manual](https://networkupstools.org/docs/man/usbhid-ups.html) indicates, not all UPSs respond to shutdown commands the same way. My UPS simply doesn't turn off when given the command.
 
+It *apppears* that using a serial connection (an therefore a different driver) could resolve the issue, but I'm not sure.
 
 # The Light at the End of the Tunnel
 Looks like the ability to edit the `HOTSYNC` parameter is coming in FreeNAS 11.3, according to the GitHub commit [HOSTSYNC exposed in Upsmon.conf](https://github.com/freenas/freenas/pull/1753/commits/992f66c2d07af2d690a9b146be673fa30feed1b3)
@@ -27,7 +28,7 @@ Looks like the ability to edit the `HOTSYNC` parameter is coming in FreeNAS 11.3
 *"This commit exposes the variable 'HOSTSYNC' in upsmon.conf file. It makes sure that the option is exposed in legacy UI as well and is configurable in ups service configuration.
 Ticket: #43932"*
 
-That's still a ways off though, so for now sticking with the setup as-is.
+Once that comes along, I'll probably try using a serial connection from FreeNAS to actually shut off the UPS. That's still a ways off though, so for now sticking with the setup as-is.
 
 # References
 http://rogerprice.org/NUT/ConfigExamples.A5.pdf
