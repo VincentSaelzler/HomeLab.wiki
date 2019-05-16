@@ -1,16 +1,16 @@
-# The Final Setup
-There are two machines involved. The R720xd (FreeNAS), and the R620 (Proxmox).
+# The Final Setup (Overview)
+There are two machines involved. The [R720xd](https://github.com/VincentSaelzler/HomeLab/blob/master/Hardware/Dell%20PowerEdge%20R720xd.md) (FreeNAS), and the [R620](https://github.com/VincentSaelzler/HomeLab/blob/master/Hardware/Dell%20PowerEdge%20R620.md) (Proxmox).
 - The UPS is connected to Proxmox via USB
 - Both of them are in slave mode.
 - The UPS remains "on" even after both servers shut off, and will the batteries will eventually grind down to 0%, despite not powering anything important.
 
-Overall, I'm not super happy with the setup
+*Overall, I'm not super happy with the setup*
 # `HOTSYNC`: The Big Stumbling Block
 I would prefer that FreeNAS was the master, and that the UPS actually shut off entirely during a power outage (to prevent it needlessly adding wear-and-tear on the batteries).
 
 The critically important aspect of the setup is to have
-1. The R620 (Proxmox) shut down first, because it's running the VMs that rely on FreeNAS iSCSI storage
-1. The R720xd (FreeNAS) shut down *after* Proxmox shuts down.
+1. Proxmox shut down first, because it's running the VMs that rely on FreeNAS iSCSI storage
+1. FreeNAS shut down *after* Proxmox shuts down.
 
 **So why not have FreeNAS as master?** Because the `HOTSYNC` parameter cannot be configured via the GUI. That parameter dictates how long FreeNAS waits to shut down. In testing, FreeNAS didn't wait long enough.
 
