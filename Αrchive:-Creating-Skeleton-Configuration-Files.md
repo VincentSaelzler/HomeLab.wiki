@@ -1,3 +1,6 @@
+**Archive Notice**
+
+This page doesn't reflect the current status of the master branch. It's still great documentation, so I kept it around!
 # Why
 The template configuration files that come installed with packages often include lots of comments and non-necessary lines.
 
