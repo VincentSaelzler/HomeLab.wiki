@@ -1,6 +1,6 @@
 Welcome to the HomeLab wiki!
 
-The pages here are an outline of the "steps taken" to achieve the results in the actual version-controlled source files of this repository.
+The pages here are an outline of the "steps taken" to achieve the results in the actual [version-controlled source files](https://github.com/VincentSaelzler/HomeLab) of this repository.
 
 Most of the pages are directly related to the source files.
 
