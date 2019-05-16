@@ -181,4 +181,6 @@ UPS: old-smart-1500 (master) (power value 1)
 
 #### Result
 
-Works, **and** resets the UPS!
+Be **very** careful here! I mistakenly thought my UPS was fully shutting down properly, it made a clunking noise (like it had just been turned on/off). Apparently it was more of a "reset" than a shutdown.
+
+With further testing (actually unplugging from the wall power), I confirmed that the UPS wasn't really shutting off.
