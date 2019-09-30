@@ -4,17 +4,16 @@ Screenshots would have been nice here, but basically went with defaults. Notable
 
 Users
 
-- un: adminvince
+- un: adminvince (Administrator Vincent)
 
 Partitioning
 
 - Use LVM
-- Leave about 20GB Free (I *think* that makes things easier when increasing disk size later)
 
 Packages
 
-- Security Updates Automatically
-- Select OpenSSH Server in meta-packages screen.
+- No automatic updates (don't want changes because working on the BlockChainBenchmark project)
+- Metapackages: OpenSSH Server and standard system utilities.
 
 ## Install Bitcoin
 
@@ -32,6 +31,8 @@ Now there will be two accounts; `vince` and `adminvince`. This increases securit
 
 ```
 adminvince@bitcoin0:~$ sudo adduser vince
+FN: Vincent
+LN: Saelzler
 ```
 
 ## Start Bitcoin, then Test It
