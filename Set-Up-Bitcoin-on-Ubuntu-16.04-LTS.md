@@ -42,9 +42,10 @@ Logged in as the unprivileged user now.
 Start
 
 ```
-vince@bitcoin0:~$ bitcoind -daemon
+vince@bitcoin0:~$ bitcoind -daemon -disablewallet
 Bitcoin server starting
 ```
+To see debugging output, use `screen`, and do not use the `-daemon` flag
 
 Wait a few minutes, then test
 
