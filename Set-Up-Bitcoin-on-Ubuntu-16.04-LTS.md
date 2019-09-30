@@ -8,7 +8,7 @@ Users
 
 Partitioning
 
-- Use LVM
+- Use LVM; accept all defaults
 
 Packages
 
